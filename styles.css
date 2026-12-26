@@ -9,11 +9,11 @@
     background-image:
      linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
      url("Burgundy Roses and Golden Audacity.png"); 
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
     width:100%;
     background-position: center;
-    height: 120px;
+    height: 200px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
