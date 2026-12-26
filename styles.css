@@ -6,4 +6,9 @@
     --fifth-color: #F2CFCA;
 }
 #BG {
-    background-image: url("Burgundy Roses and Golden Audacity.png"); }
+    background-image: url("Burgundy Roses and Golden Audacity.png"); 
+    background-size: cover;
+    width:100%;
+    background-position: center;
+    height: 300px;
+}
