@@ -13,9 +13,13 @@
     height: 300px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    justify-content: flex-start;
+    align-items: flex-start;
 }
 .title{
     font-family: "Pinyon Script", sans-serif;
+    font-weight: bolder;
+    font-size: 3rem;
+    color: white;
+    margin: 15px 20px;
 }
